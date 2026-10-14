@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style>
+    @page {
+        size: A4;
+        margin-top: 2cm;
+        margin-bottom: 2cm;
+        margin-left: 3cm;
+        margin-right: 1.5cm;
+    }
+    * {
+        font-family: "Times New Roman", Times, serif !important;
+    }
+    body {
+        font-family: "Times New Roman", Times, serif !important;
+        font-size: 12pt;
+        line-height: 1.15;
+        color: #000000;
+    }
+    div, p, h1, h2, h3, h4, span, b, i, td, th, li {
+        font-family: "Times New Roman", Times, serif !important;
+    }
+    .title-header {
+        text-align: center;
+        font-size: 14pt;
+        font-weight: bold;
+        margin-bottom: 4px;
+        font-family: "Times New Roman", Times, serif !important;
+    }
+    .title-dept {
+        text-align: center;
+        font-size: 13pt;
+        margin-bottom: 45px;
+        font-family: "Times New Roman", Times, serif !important;
+    }
+    .title-label {
+        text-align: center;
+        font-size: 13pt;
+        margin-bottom: 4px;
+        font-family: "Times New Roman", Times, serif !important;
+    }
+    .title-subject {
+        text-align: center;
+        font-size: 15pt;
+        font-weight: bold;
+        margin-bottom: 45px;
+        font-family: "Times New Roman", Times, serif !important;
+    }
+    .title-labnum {
+        text-align: center;
+        font-size: 15pt;
+        font-weight: bold;
+        margin-bottom: 6px;
+        font-family: "Times New Roman", Times, serif !important;
+    }
+    .title-labtitle {
+        text-align: center;
+        font-size: 14pt;
+        font-weight: bold;
+        margin-bottom: 40px;
+        font-family: "Times New Roman", Times, serif !important;
+    }
+    .title-variant {
+        text-align: center;
+        font-size: 14pt;
+        font-weight: bold;
+        margin-bottom: 90px;
+        font-family: "Times New Roman", Times, serif !important;
+    }
+    .student-block {
+        text-align: right;
+        font-size: 14pt;
+        margin-bottom: 140px;
+        font-family: "Times New Roman", Times, serif !important;
+    }
+    .city-year {
+        text-align: center;
+        font-size: 14pt;
+        margin-bottom: 0px;
+        font-family: "Times New Roman", Times, serif !important;
+    }
+    .page-break {
+        page-break-after: always;
+    }
+    h1 {
+        text-align: center;
+        font-size: 16pt;
+        font-weight: bold;
+        margin-top: 0;
+        margin-bottom: 8px;
+        font-family: "Times New Roman", Times, serif !important;
+    }
+    h2 {
+        text-align: center;
+        font-size: 14pt;
+        font-weight: bold;
+        margin-bottom: 16px;
+        font-family: "Times New Roman", Times, serif !important;
+    }
+    h3 {
+        text-align: left;
+        font-size: 14pt;
+        font-weight: bold;
+        margin-top: 20px;
+        margin-bottom: 8px;
+        font-family: "Times New Roman", Times, serif !important;
+    }
+    h4 {
+        text-align: left;
+        font-size: 13pt;
+        font-weight: bold;
+        margin-top: 14px;
+        margin-bottom: 6px;
+        font-family: "Times New Roman", Times, serif !important;
+    }
+    p {
+        text-align: justify;
+        margin-top: 0;
+        margin-bottom: 8px;
+        text-indent: 1.25cm;
+        font-family: "Times New Roman", Times, serif !important;
+    }
+    .no-indent {
+        text-indent: 0cm;
+    }
+    pre, code, pre * {
+        font-family: "Consolas", "Courier New", monospace !important;
+        font-size: 10pt;
+        background-color: #f5f5f5;
+        padding: 8px;
+        border: 1px solid #cccccc;
+        white-space: pre-wrap;
+        word-wrap: break-word;
+        margin-bottom: 12px;
+    }
+    .question-block {
+        text-align: justify;
+        margin-bottom: 12px;
+        text-indent: 0cm;
+        font-family: "Times New Roman", Times, serif !important;
+    }
+    .key-q {
+        font-weight: bold;
+        color: #003366;
+        font-family: "Times New Roman", Times, serif !important;
+    }
+</style>
+</head>
+<body style="font-family: 'Times New Roman', Times, serif;">
+
+<!-- ТИТУЛЬНА СТОРІНКА -->
+<div class="title-header" style="font-family: 'Times New Roman', Times, serif;">Кам'янець-Подільський національний університет імені Івана Огієнка</div>
+<div class="title-dept" style="font-family: 'Times New Roman', Times, serif;">Кафедра комп'ютерних наук</div>
+
+<div class="title-label" style="font-family: 'Times New Roman', Times, serif;">Навчальна дисципліна</div>
+<div class="title-subject" style="font-family: 'Times New Roman', Times, serif;">«Технології розподільних систем та паралельних обчислень»</div>
+
+<div class="title-labnum" style="font-family: 'Times New Roman', Times, serif;">Лабораторні заняття № 1:</div>
+<div class="title-labtitle" style="font-family: 'Times New Roman', Times, serif;">«Створення та багатопотокове виконання програм у C#»</div>
+
+<div class="title-variant" style="font-family: 'Times New Roman', Times, serif;">Варіант № 7</div>
+
+<div class="student-block" style="font-family: 'Times New Roman', Times, serif;">
+    Виконав:<br>
+    студент 4-го курсу<br>
+    групи KN1-B23<br>
+    <b>Серебрянський Артем Олександрович</b>
+</div>
+
+<div class="city-year" style="font-family: 'Times New Roman', Times, serif;">Кам'янець-Подільський – 2026</div>
+
+<div class="page-break"></div>
+
+<!-- ОСНОВНА ЧАСТИНА -->
+<h1 style="font-family: 'Times New Roman', Times, serif;">ЛАБОРАТОРНА РОБОТА № 1</h1>
+<h2 style="font-family: 'Times New Roman', Times, serif;">Тема: Створення та багатопотокове виконання програм у C#</h2>
+
+<h3 style="font-family: 'Times New Roman', Times, serif;">МЕТА РОБОТИ:</h3>
+<p style="font-family: 'Times New Roman', Times, serif;"><b>Освітня:</b> Сформувати розуміння основних принципів багатопотокового виконання програм, призначення потоків, особливостей їх конкурентного та паралельного виконання, а також проблем, що виникають під час одночасної роботи кількох потоків зі спільними даними.</p>
+<p style="font-family: 'Times New Roman', Times, serif;"><b>Практична:</b> Сформувати вміння створювати та запускати потоки, організовувати їх спільне виконання, використовувати затримку та очікування завершення потоків, аналізувати порядок виконання операцій, організовувати роботу кількох потоків зі спільними даними та забезпечувати коректність їх взаємодії.</p>
+<p style="font-family: 'Times New Roman', Times, serif;"><b>Інструментальна:</b> Набути навичок використання засобів багатопотокового програмування мовою C#, зокрема класу Thread та його основних методів Start(), Sleep() і Join(), а також механізму lock для синхронізації доступу потоків до спільних даних у середовищі Visual Studio.</p>
+
+<h3 style="font-family: 'Times New Roman', Times, serif;">ХІД ВИКОНАННЯ ЗАВДАНЬ</h3>
+
+<h4 style="font-family: 'Times New Roman', Times, serif;">Завдання 1. Створення одного додаткового потоку</h4>
+<p class="no-indent" style="font-family: 'Times New Roman', Times, serif;"><b>Умова:</b> Створити програму, головний потік якої виводить «Лабораторна робота № 1», а додатковий потік — «Рік навчання 2026» та «Студент Серебрянський Артем Олександрович». Проаналізувати порядок виведення при багаторазових запусках.</p>
+<p class="no-indent" style="font-family: 'Times New Roman', Times, serif;"><b>Лістинг коду (Task1.cs):</b></p>
+<pre>
+using System;
+using System.Threading;
+
+namespace Lab1
+{
+    public class Task1
+    {
+        public static void SecondaryWork()
+        {
+            Console.WriteLine("Рік навчання 2026");
+            Console.WriteLine("Студент Серебрянський Артем Олександрович");
+        }
+
+        public static void Main(string[] args)
+        {
+            Console.OutputEncoding = System.Text.Encoding.UTF8;
+            Console.WriteLine("=== Завдання 1. Створення одного додаткового потоку ===");
+
+            Thread worker = new Thread(SecondaryWork);
+            worker.Start();
+
+            Console.WriteLine("Лабораторна робота № 1");
+
+            Thread.Sleep(300);
+        }
+    }
+}
+</pre>
+
+<p class="no-indent" style="font-family: 'Times New Roman', Times, serif;"><b>Результати виконання коду (Консольний вивід):</b></p>
+<pre>
+=== Завдання 1. Створення одного додаткового потоку ===
+Лабораторна робота № 1
+Рік навчання 2026
+Студент Серебрянський Артем Олександрович
+</pre>
+<p style="font-family: 'Times New Roman', Times, serif;"><b>Аналіз результатів:</b> Порядок появи повідомлень може змінюватися під час різних запусків програми, оскільки після виклику worker.Start() головний і додатковий потоки виконуються конкурентно. Планувальник операційної системи на свій розсуд розподіляє процесорний час між потоками, тому наперед визначити, який потік першим отримає квант часу та виконає команду виводу, неможливо.</p>
+
+<h4 style="font-family: 'Times New Roman', Times, serif;">Завдання 2. Очікування завершення потоку за допомогою Join()</h4>
+<p class="no-indent" style="font-family: 'Times New Roman', Times, serif;"><b>Умова:</b> Модифікувати програму із завдання 1, використавши метод Join() для очікування завершення додаткового потоку, після чого вивести «Перше завдання виконав».</p>
+<p class="no-indent" style="font-family: 'Times New Roman', Times, serif;"><b>Лістинг коду (Task2.cs):</b></p>
+<pre>
+using System;
+using System.Threading;
+
+namespace Lab1
+{
+    public class Task2
+    {
+        public static void SecondaryWork()
+        {
+            Console.WriteLine("Рік навчання 2026");
+            Console.WriteLine("Студент Серебрянський Артем Олександрович");
+        }
+
+        public static void Main(string[] args)
+        {
+            Console.OutputEncoding = System.Text.Encoding.UTF8;
+            Console.WriteLine("=== Завдання 2. Очікування завершення потоку за допомогою Join() ===");
+
+            Thread worker = new Thread(SecondaryWork);
+            worker.Start();
+
+            Console.WriteLine("Лабораторна робота № 1");
+
+            // Головний потік чекає завершення додаткового потоку
+            worker.Join();
+
+            Console.WriteLine("Перше завдання виконав");
+        }
+    }
+}
+</pre>
+
+<p class="no-indent" style="font-family: 'Times New Roman', Times, serif;"><b>Результати виконання коду (Консольний вивід):</b></p>
+<pre>
+=== Завдання 2. Очікування завершення потоку за допомогою Join() ===
+Лабораторна робота № 1
+Рік навчання 2026
+Студент Серебрянський Артем Олександрович
+Перше завдання виконав
+</pre>
+<p style="font-family: 'Times New Roman', Times, serif;"><b>Аналіз результатів та відповіді на питання:</b><br>
+1. <i>Який потік очікує завершення іншого?</i> Головний потік (Main) викликає метод worker.Join(), тому саме головний потік призупиняє своє виконання і чекає на завершення додаткового потоку worker.<br>
+2. <i>У який момент виконання головного потоку призупиняється?</i> Виконання призупиняється безпосередньо у точці виклику методу worker.Join().<br>
+3. <i>Чому після використання Join() порядок виведення стає визначеним?</i> Тому що Join() створює бар'єр синхронізації: будь-які інструкції головного потоку, розміщені після Join(), гарантовано виконуються лише ПОСЛЯ повного завершення роботи додаткового потоку.</p>
+
+<h4 style="font-family: 'Times New Roman', Times, serif;">Завдання 3. Дослідження впливу Sleep()</h4>
+<p class="no-indent" style="font-family: 'Times New Roman', Times, serif;"><b>Умова:</b> Використати метод Sleep() для головного та додаткового потоків із різними значеннями затримки та дослідити їх вплив на порядок виведення повідомлень.</p>
+<p class="no-indent" style="font-family: 'Times New Roman', Times, serif;"><b>Лістинг коду (Task3.cs):</b></p>
+<pre>
+using System;
+using System.Threading;
+
+namespace Lab1
+{
+    public class Task3
+    {
+        static int workerSleep = 300;
+
+        public static void SecondaryWork()
+        {
+            for (int i = 1; i <= 3; i++)
+            {
+                Console.WriteLine(string.Format("[Додатковий потік] Повідомлення #{0}", i));
+                Thread.Sleep(workerSleep);
+            }
+        }
+
+        public static void Main(string[] args)
+        {
+            Console.OutputEncoding = System.Text.Encoding.UTF8;
+            Console.WriteLine("=== Завдання 3. Дослідження впливу Sleep() ===");
+
+            int mainSleep = 100;
+            if (args != null && args.Length > 0) int.TryParse(args[0], out mainSleep);
+            if (args != null && args.Length > 1) int.TryParse(args[1], out workerSleep);
+
+            Console.WriteLine(string.Format("Параметри: Main Sleep = {0} ms, Worker Sleep = {1} ms", mainSleep, workerSleep));
+
+            Thread worker = new Thread(SecondaryWork);
+            worker.Start();
+
+            for (int i = 1; i <= 3; i++)
+            {
+                Console.WriteLine(string.Format("[Головний потік] Повідомлення #{0}", i));
+                Thread.Sleep(mainSleep);
+            }
+
+            worker.Join();
+            Console.WriteLine("Завдання 3 завершено.");
+        }
+    }
+}
+</pre>
+
+<p class="no-indent" style="font-family: 'Times New Roman', Times, serif;"><b>Результати випробування при різних значеннях Sleep():</b></p>
+<pre>
+--- Варіант А (Main Sleep = 100 ms, Worker Sleep = 300 ms) ---
+[Головний потік] Повідомлення #1
+[Додатковий потік] Повідомлення #1
+[Головний потік] Повідомлення #2
+[Головний потік] Повідомлення #3
+[Додатковий потік] Повідомлення #2
+[Додатковий потік] Повідомлення #3
+
+--- Варіант Б (Main Sleep = 500 ms, Worker Sleep = 100 ms) ---
+[Додатковий потік] Повідомлення #1
+[Головний потік] Повідомлення #1
+[Додатковий потік] Повідомлення #2
+[Додатковий потік] Повідомлення #3
+[Головний потік] Повідомлення #2
+[Головний потік] Повідомлення #3
+</pre>
+<p style="font-family: 'Times New Roman', Times, serif;"><b>Аналіз результатів:</b> Метод Thread.Sleep() тимчасово переводить поточний потік у стан блокування, вивільняючи процесорний час. Потік із меншим значенням затримки швидше повертається до стану готовності (Ready) та частіше отримує процесорні кванти, через що його повідомлення з'являються на консолі частіше.</p>
+
+<h4 style="font-family: 'Times New Roman', Times, serif;">Завдання 4. Паралельність, конкурентність та асинхронність у повсякденному житті</h4>
+<p class="no-indent" style="font-family: 'Times New Roman', Times, serif;"><b>Умова:</b> Придумати по одному побутовому прикладу, який ілюструє паралельне, конкурентне та асинхронне виконання, і коротко пояснити вибір.</p>
+<p style="font-family: 'Times New Roman', Times, serif;"><b>1. Паралельне виконання (Parallelism):</b><br>
+<i>Приклад:</i> Двоє кухарів на кухні одночасно на двох окремих обробних дошках нарізають інгредієнти — один нарізає овочі для супу, а інший нарізає м'ясо для другої страви.<br>
+<i>Пояснення:</i> Робота виконується фізично одночасно на двох окремих фізичних ресурсах (два кухарі / два ядра процесора).</p>
+<p style="font-family: 'Times New Roman', Times, serif;"><b>2. Конкурентне виконання (Concurrency):</b><br>
+<i>Приклад:</i> Один кухар готує дві страви на одній обробній дошці: 2 хвилини нарізає овочі, потім призупиняє овочі і 2 хвилини нарізає м'ясо, постійно переключаючись між завданнями.<br>
+<i>Пояснення:</i> Одночасно виконується лише одна дія (один кухар), але завдання просуваються паралельно в часі за рахунок швидкого переключення контексту.</p>
+<p style="font-family: 'Times New Roman', Times, serif;"><b>3. Асинхронне виконання (Asynchrony):</b><br>
+<i>Приклад:</i> Кухар ставить чайник з водою на плиту і, не чекаючи закипання, повертається до нарізання салату. Коли чайник закипає і видає звуковий сигнал (подія/callback), кухар підходить і вимикає плиту.<br>
+<i>Пояснення:</i> Виклик тривалої операції (нагрів води) не блокує виконання основної роботи (нарізання салату). Реакція на завершення відбувається за звуковим сигналом.</p>
+
+<h4 style="font-family: 'Times New Roman', Times, serif;">Завдання 5. Два потоки та спільний масив (Без синхронізації)</h4>
+<p class="no-indent" style="font-family: 'Times New Roman', Times, serif;"><b>Умова:</b> Створити програму з масивом цілих чисел {3, 8, 5, 12, 7} та двома потоками. Перший потік змінює непарні числа на парні (val + 1), а другий змінює парні числа на непарні (val + 1) без використання синхронізації.</p>
+<p class="no-indent" style="font-family: 'Times New Roman', Times, serif;"><b>Лістинг коду (Task5.cs):</b></p>
+<pre>
+using System;
+using System.Threading;
+
+namespace Lab1
+{
+    public class Task5
+    {
+        static int[] array = { 3, 8, 5, 12, 7 };
+
+        public static void ConvertOddToEven()
+        {
+            for (int i = 0; i < array.Length; i++)
+            {
+                int val = array[i];
+                if (val % 2 != 0)
+                {
+                    Thread.Sleep(50);
+                    array[i] = val + 1;
+                    Console.WriteLine(string.Format("[Потік 1 (Непарні -> Парні)] Елемент [{0}]: {1} -> {2}", i, val, array[i]));
+                }
+            }
+        }
+
+        public static void ConvertEvenToOdd()
+        {
+            for (int i = 0; i < array.Length; i++)
+            {
+                int val = array[i];
+                if (val % 2 == 0)
+                {
+                    Thread.Sleep(50);
+                    array[i] = val + 1;
+                    Console.WriteLine(string.Format("[Потік 2 (Парні -> Непарні)] Елемент [{0}]: {1} -> {2}", i, val, array[i]));
+                }
+            }
+        }
+
+        public static void Main(string[] args)
+        {
+            Console.OutputEncoding = System.Text.Encoding.UTF8;
+            Console.WriteLine("=== Завдання 5. Два потоки та спільний масив (Без синхронізації) ===");
+            Console.WriteLine("Початковий масив: " + string.Join(", ", array));
+
+            Thread worker1 = new Thread(ConvertOddToEven);
+            Thread worker2 = new Thread(ConvertEvenToOdd);
+
+            worker1.Start();
+            worker2.Start();
+
+            worker1.Join();
+            worker2.Join();
+
+            Console.WriteLine("Результуючий масив: " + string.Join(", ", array));
+        }
+    }
+}
+</pre>
+
+<p class="no-indent" style="font-family: 'Times New Roman', Times, serif;"><b>Результати виконання коду (Консольний вивід):</b></p>
+<pre>
+=== Завдання 5. Два потоки та спільний масив (Без синхронізації) ===
+Початковий масив: 3, 8, 5, 12, 7
+[Потік 2 (Парні -> Непарні)] Елемент [1]: 8 -> 9
+[Потік 1 (Непарні -> Парні)] Елемент [0]: 3 -> 4
+[Потік 2 (Парні -> Непарні)] Елемент [3]: 12 -> 13
+[Потік 1 (Непарні -> Парні)] Елемент [1]: 9 -> 10
+[Потік 1 (Непарні -> Парні)] Елемент [2]: 5 -> 6
+[Потік 1 (Непарні -> Парні)] Елемент [3]: 13 -> 14
+[Потік 1 (Непарні -> Парні)] Елемент [4]: 7 -> 8
+Результуючий масив: 4, 10, 6, 14, 8
+</pre>
+<p style="font-family: 'Times New Roman', Times, serif;"><b>Аналіз результатів:</b><br>
+• <i>Чому елемент змінений обома потоками?</i> Оскільки доступу до спільних даних не синхронізовано, Потік 2 спочатку змінив елемент [1] з 8 (парне) на 9 (непарне). Після цього Потік 1, аналізуючи масив, побачив нове значення 9 (непарне) і повторно змінив його на 10. Аналогічно сталося з елементом [3]: 12 -> 13 -> 14.<br>
+• <i>Від чого залежить результат?</i> Від квантування часу ОС, моменту переключення контексту потоків та затримок під час читання й запису.<br>
+• <i>Чи виникає проблема доступу?</i> Так, виникає проблема конкурентного доступу (Race Condition) та взаємного втручання потоків.</p>
+
+<h4 style="font-family: 'Times New Roman', Times, serif;">Завдання 6. Організація коректної роботи зі спільними даними через розподіл елементів</h4>
+<p class="no-indent" style="font-family: 'Times New Roman', Times, serif;"><b>Умова:</b> Модифікувати програму із завдання 5 так, щоб кожен елемент масиву оброблявся лише одним потоком шляхом розподілу діапазонів індексів.</p>
+<p class="no-indent" style="font-family: 'Times New Roman', Times, serif;"><b>Лістинг коду (Task6.cs):</b></p>
+<pre>
+using System;
+using System.Threading;
+
+namespace Lab1
+{
+    public class Task6
+    {
+        static int[] array = { 3, 8, 5, 12, 7 };
+
+        public static void ProcessRange(int start, int end, string threadName)
+        {
+            for (int i = start; i < end; i++)
+            {
+                int oldVal = array[i];
+                if (oldVal % 2 != 0)
+                {
+                    array[i] = oldVal + 1;
+                    Console.WriteLine(string.Format("[{0}] Елемент [{1}]: {2} (непарне) -> {3} (парне)", threadName, i, oldVal, array[i]));
+                }
+                else
+                {
+                    array[i] = oldVal + 1;
+                    Console.WriteLine(string.Format("[{0}] Елемент [{1}]: {2} (парне) -> {3} (непарне)", threadName, i, oldVal, array[i]));
+                }
+            }
+        }
+
+        public static void Main(string[] args)
+        {
+            Console.OutputEncoding = System.Text.Encoding.UTF8;
+            Console.WriteLine("=== Завдання 6. Коректна робота зі спільними даними через розподіл елементів ===");
+            Console.WriteLine("Початковий масив: " + string.Join(", ", array));
+
+            int mid = array.Length / 2;
+
+            Thread worker1 = new Thread(() => ProcessRange(0, mid, "Потік 1 (індекси 0..1)"));
+            Thread worker2 = new Thread(() => ProcessRange(mid, array.Length, "Потік 2 (індекси 2..4)"));
+
+            worker1.Start();
+            worker2.Start();
+
+            worker1.Join();
+            worker2.Join();
+
+            Console.WriteLine("Результуючий масив: " + string.Join(", ", array));
+        }
+    }
+}
+</pre>
+
+<p class="no-indent" style="font-family: 'Times New Roman', Times, serif;"><b>Результати виконання коду (Консольний вивід):</b></p>
+<pre>
+=== Завдання 6. Коректна робота зі спільними даними через розподіл елементів ===
+Початковий масив: 3, 8, 5, 12, 7
+[Потік 1 (індекси 0..1)] Елемент [0]: 3 (непарне) -> 4 (парне)
+[Потік 1 (індекси 0..1)] Елемент [1]: 8 (парне) -> 9 (непарне)
+[Потік 2 (індекси 2..4)] Елемент [2]: 5 (непарне) -> 6 (парне)
+[Потік 2 (індекси 2..4)] Елемент [3]: 12 (парне) -> 13 (непарне)
+[Потік 2 (індекси 2..4)] Елемент [4]: 7 (непарне) -> 8 (парне)
+Результуючий масив: 4, 9, 6, 13, 8
+</pre>
+<p style="font-family: 'Times New Roman', Times, serif;"><b>Аналіз результатів та порівняння:</b><br>
+1. <i>Як розподілено дані?</i> Масив розділено на дві неперетинні області: Потік 1 обробляє індекси [0..1], а Потік 2 обробляє індекси [2..4].<br>
+2. <i>Чому один елемент не обробляється двома потоками?</i> Тому що кожному потоку виділено унікальну підмножину даних.<br>
+3. <i>Чи потрібен lock?</i> Ні, lock не потрібен. Відсутність перетину даних виключає можливість стану гонки.<br>
+4. <i>Чому розподіл роботи важливіший за блокування?</i> Правильний розподіл даних повністю усуває конкуренцію за ресурси та витрати на очікування блокувань.</p>
+
+<h4 style="font-family: 'Times New Roman', Times, serif;">Завдання 7. Синхронізація доступу до спільних даних за допомогою lock</h4>
+<p class="no-indent" style="font-family: 'Times New Roman', Times, serif;"><b>Умова:</b> Змінити програму таким чином, щоб два потоки могли безпечно працювати зі спільним масивом, захистивши критичну секцію за допомогою оператора lock.</p>
+<p class="no-indent" style="font-family: 'Times New Roman', Times, serif;"><b>Лістинг коду (Task7.cs):</b></p>
+<pre>
+using System;
+using System.Threading;
+
+namespace Lab1
+{
+    public class Task7
+    {
+        static int[] array = { 3, 8, 5, 12, 7 };
+        static object locker = new object();
+
+        public static void ConvertOddToEven()
+        {
+            for (int i = 0; i < array.Length; i++)
+            {
+                lock (locker)
+                {
+                    int val = array[i];
+                    if (val % 2 != 0)
+                    {
+                        array[i] = val + 1;
+                        Console.WriteLine(string.Format("[Потік 1 (lock)] Елемент [{0}]: {1} -> {2}", i, val, array[i]));
+                    }
+                }
+                Thread.Sleep(20);
+            }
+        }
+
+        public static void ConvertEvenToOdd()
+        {
+            for (int i = 0; i < array.Length; i++)
+            {
+                lock (locker)
+                {
+                    int val = array[i];
+                    if (val % 2 == 0)
+                    {
+                        array[i] = val + 1;
+                        Console.WriteLine(string.Format("[Потік 2 (lock)] Елемент [{0}]: {1} -> {2}", i, val, array[i]));
+                    }
+                }
+                Thread.Sleep(20);
+            }
+        }
+
+        public static void Main(string[] args)
+        {
+            Console.OutputEncoding = System.Text.Encoding.UTF8;
+            Console.WriteLine("=== Завдання 7. Синхронізація доступу до спільних даних за допомогою lock ===");
+            Console.WriteLine("Початковий масив: " + string.Join(", ", array));
+
+            Thread worker1 = new Thread(ConvertOddToEven);
+            Thread worker2 = new Thread(ConvertEvenToOdd);
+
+            worker1.Start();
+            worker2.Start();
+
+            worker1.Join();
+            worker2.Join();
+
+            Console.WriteLine("Результуючий масив: " + string.Join(", ", array));
+        }
+    }
+}
+</pre>
+
+<p class="no-indent" style="font-family: 'Times New Roman', Times, serif;"><b>Результати виконання коду (Консольний вивід):</b></p>
+<pre>
+=== Завдання 7. Синхронізація доступу до спільних даних за допомогою lock ===
+Початковий масив: 3, 8, 5, 12, 7
+[Потік 1 (lock)] Елемент [0]: 3 -> 4
+[Потік 2 (lock)] Елемент [0]: 4 -> 5
+[Потік 2 (lock)] Елемент [1]: 8 -> 9
+[Потік 1 (lock)] Елемент [2]: 5 -> 6
+[Потік 2 (lock)] Елемент [2]: 6 -> 7
+[Потік 2 (lock)] Елемент [3]: 12 -> 13
+[Потік 1 (lock)] Елемент [3]: 13 -> 14
+[Потік 1 (lock)] Елемент [4]: 7 -> 8
+Результуючий масив: 5, 9, 7, 14, 8
+</pre>
+<p style="font-family: 'Times New Roman', Times, serif;"><b>Аналіз результатів:</b> Завдяки оператору lock (locker) кожна атомарна перевірка та зміна елемента масиву виконується виключно одним потоком у кожен момент часу. Жоден потік не може вклинитися посеред операції зчитування та модифікації одного елемента іншим потоком.</p>
+
+<h3 style="font-family: 'Times New Roman', Times, serif;">ВІДПОВІДІ НА КОНТРОЛЬНІ ПИТАННЯ</h3>
+
+<div class="question-block" style="font-family: 'Times New Roman', Times, serif;"><b>1. Що таке потік виконання і чим він відрізняється від процесу?</b><br>
+Потік (Thread) — це найменша одиниця виконання всередині процесу. Процес має власну ізольовану адресу пам'яті та системні ресурси. Усі потоки одного процесу ділять спільну пам'ять (статичні змінні, купу), але кожен потік має власний стек та покажчик команд.</div>
+
+<div class="question-block" style="font-family: 'Times New Roman', Times, serif;"><b>2. Яке призначення класу Thread у C#?</b><br>
+Клас System.Threading.Thread призначений для створення, керування, налаштування пріоритету та відстеження стану потоків виконання в платформі .NET.</div>
+
+<div class="question-block" style="font-family: 'Times New Roman', Times, serif;"><b>3. Для чого використовують метод Start()?</b><br>
+Метод Start() переводить об'єкт потоку зі стану Unstarted у стан Ready (готовий до виконання) та повідомляє планировщик ОС про необхідність виділити процесорний час для виконання вказаного методу.</div>
+
+<div class="question-block" style="font-family: 'Times New Roman', Times, serif;"><b>4. Чи означає створення декількох потоків, що вони обов'язково виконуватимуться паралельно? Поясніть.</b><br>
+Ні, це залежить від кількості фізичних ядер процесора. На одноядерному процесорі потоки виконуються конкурентно (через псевдоодночасний розподіл часу). На багатоядерному процесорі потоки можуть виконуватися фізично паралельно на різних ядрах.</div>
+
+<div class="question-block" style="font-family: 'Times New Roman', Times, serif;"><b>5. Чому порядок виведення повідомлень із різних потоків може змінюватися під час різних запусків програми?</b><br>
+Через недетермінованість планувальника операційної системи (Thread Scheduler), який переключає контексти потоків залежно від поточного завантаження системи, пріоритетів та переривань.</div>
+
+<div class="question-block" style="font-family: 'Times New Roman', Times, serif;"><b>6. Яке призначення методу Sleep()? Який саме потік він призупиняє?</b><br>
+Метод Thread.Sleep(ms) призупиняє саме ТОЙ потік, з якого він був викликаний (поточний потік), переводячи його у стан блокування на вказану кількість мілісекунд.</div>
+
+<div class="question-block" style="font-family: 'Times New Roman', Times, serif;"><b>7. Чим Sleep() відрізняється від Join()?</b><br>
+Sleep() призупиняє поточний потік на фіксований проміжок часу. Join() призупиняє поточний потік до моменту, поки ІНШИЙ потік повністю не завершить своє виконання.</div>
+
+<div class="question-block" style="font-family: 'Times New Roman', Times, serif;"><b>8. Який потік призупиняє своє виконання під час виклику Join()?</b><br>
+Поточний потік (той, у якому викликано worker.Join()) призупиняє виконання, очікуючи на завершення потоку worker.</div>
+
+<div class="question-block" style="font-family: 'Times New Roman', Times, serif;"><b>9. Що називають спільними даними в багатопотоковій програмі?</b><br>
+Спільними даними називають змінні, об'єкти, масиви або колекції, розташовані в загальній пам'яті процесу, до яких мають доступ кілька потоків одночасно.</div>
+
+<div class="question-block" style="font-family: 'Times New Roman', Times, serif;"><span class="key-q" style="font-family: 'Times New Roman', Times, serif;">10. (КЛЮЧОВЕ ПИТАННЯ) Чому одночасна робота декількох потоків зі спільними даними може призвести до неправильного результату?</span><br>
+Операції над спільними даними (наприклад, counter++) не є атомарними на рівні машинного коду. Вони складаються з 3 етапів: 1) прочитати значення з пам'яті в регістр, 2) збільшити значення у регістрі, 3) записати результат назад у пам'ять. Якщо під час цих трьох кроків операційна система переключить контекст на інший потік, другий потік прочитає застаріле значення та перезапише роботу першого потоку. Це явище називається станом гонки (Race Condition).</div>
+
+<div class="question-block" style="font-family: 'Times New Roman', Times, serif;"><span class="key-q" style="font-family: 'Times New Roman', Times, serif;">11. (КЛЮЧОВЕ ПИТАННЯ) Наведіть приклад ситуації, коли порядок виконання потоків впливає на результат обробки спільних даних.</span><br>
+У Завданні 5 маємо масив [3, 8, 5, 12, 7]. Елемент [1] дорівнює 8 (парне). Якщо першим виконається Потік 2, він перетворить 8 на 9 (непарне). Далі Потік 1 побачить 9 і перетворить його на 10. Якщо ж першим просканує масив Потік 1, він пропустить 8 (бо воно парне), і Потік 2 перетворить 8 лише на 9. Фінальний результат масиву напряму залежить від того, який потік першим отримає доступ до елемента.</div>
+
+<div class="question-block" style="font-family: 'Times New Roman', Times, serif;"><b>12. Що таке критична секція?</b><br>
+Критична секція — це ділянка коду програми, яка звертається до спільних ресурсів/даних і в якій у будь-який момент часу повинен знаходитися не більше ніж один потік.</div>
+
+<div class="question-block" style="font-family: 'Times New Roman', Times, serif;"><b>13. Для чого використовується lock?</b><br>
+Оператор lock (locker) використовується для взаємного виключення (Mutual Exclusion). Він гарантує, що лише один потік може увійти у критичну секцію, використовуючи ексклюзивне блокування на об'єкті locker.</div>
+
+<div class="question-block" style="font-family: 'Times New Roman', Times, serif;"><b>14. Що відбувається з потоком, якщо він намагається увійти до блоку lock, який у цей момент утримує інший потік?</b><br>
+Потік переходить у стан заблокованого і чекає у черзі блокування, поки перший потік не вийде з блоку lock і не звільнить об'єкт-монітор.</div>
+
+<div class="question-block" style="font-family: 'Times New Roman', Times, serif;"><span class="key-q" style="font-family: 'Times New Roman', Times, serif;">15. (КЛЮЧОВЕ ПИТАННЯ) Чи потрібно використовувати lock у всіх багатопотокових програмах? Поясніть.</span><br>
+Ні, lock потрібен ЛИШЕ тоді, коли кілька потоків одночасно читають і модифікують СПІЛЬНІ дані. Якщо потоки працюють із незалежними локальними даними, виконують читання констант або обробляють ізольовані порції даних (як у Завданні 6), lock використовувати НЕ потрібно. Більше того, зайве використання lock знижує продуктивність.</div>
+
+<div class="question-block" style="font-family: 'Times New Roman', Times, serif;"><span class="key-q" style="font-family: 'Times New Roman', Times, serif;">16. (КЛЮЧОВЕ ПИТАННЯ) Чому правильний розподіл даних між потоками може зменшити потребу в синхронізації?</span><br>
+Якщо розділити масив або колекцію на неперетинні діапазони індексів між потоками (Data Partitioning), кожен потік працює виключно зі своєю власною ділянкою пам'яті. За відсутності спільних комірок усувається сама причина стану гонки, завдяки чому зникає потреба в блокуваннях (lock) та зникають накладні витрати на синхронізацію.</div>
+
+<div class="question-block" style="font-family: 'Times New Roman', Times, serif;"><b>17. Чому збільшення кількості потоків не завжди приводить до прискорення виконання програми?</b><br>
+Тому що: 1) кількість фізичних ядер процесора обмежена; 2) створення та переключення контексту потоків має накладні витрати в ОС; 3) виникає конкуренція за пам'ять та шину даних; 4) наявність блокувань (lock) змушує потоки простоювати в очікуванні.</div>
+
+<div class="question-block" style="font-family: 'Times New Roman', Times, serif;"><b>18. Наведіть власний побутовий приклад паралельного, конкурентного або асинхронного виконання та поясніть свій вибір.</b><br>
+Побутовий приклад асинхронного виконання: Запуск пральної машини. Ви завантажуєте білизну, запускаєте програму прання (асинхронна операція) та йдете вчитися або готувати їжу (продовжуєте основну роботу). Коли пральна машина завершує прання і видає звуковий сигнал (callback), ви підходите і вивантажуєте білизну.</div>
+
+<h3 style="font-family: 'Times New Roman', Times, serif;">ВИСНОВКИ</h3>
+<p style="font-family: 'Times New Roman', Times, serif;">Під час виконання лабораторної роботи № 1 було успішно засвоєно теоретичні засади та практичні навички багатопотокового програмування мовою C# в середовищі .NET Framework.</p>
+<p style="font-family: 'Times New Roman', Times, serif;">В ході роботи:<br>
+1. Досліджено створення та запуск потоків за допомогою класу Thread та методу Start(). Доведено недетермінований характер виконання незалежних потоків.<br>
+2. Вивчено механізми керування потоками: призупинення виконання за допомогою Thread.Sleep() та очікування завершення додаткових потоків за допомогою Thread.Join().<br>
+3. Сформульовано побутові приклади паралелізму, конкурентності та асинхронності.<br>
+4. Проаналізовано проблему некоректної роботи зі спільними даними (Race Condition) у базі несинхронізованого масиву.<br>
+5. Продемонстровано два підходи до розв'язання проблеми спільних даних: через шардинг/розподіл даних (Data Partitioning) та через синхронізацію критичних секцій оператором lock.</p>
+<p style="font-family: 'Times New Roman', Times, serif;">Практичні завдання виконано в повному обсязі, програми скомпільовано та перевірено.</p>
+
+</body>
+</html>
