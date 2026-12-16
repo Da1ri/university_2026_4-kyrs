@@ -1,0 +1,9 @@
+**/shablon/**
+**/*.xlsx
+**/*.docx
+**/*.pdf
+**/*.md
+creds.json
+client_secret*.json
+tests/**
+node_modules/**
