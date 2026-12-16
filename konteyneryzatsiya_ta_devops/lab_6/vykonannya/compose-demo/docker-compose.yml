@@ -1,0 +1,25 @@
+services:
+  web:
+    build: ./web
+    ports:
+      - "${WEB_PORT}:5000"
+    environment:
+      - API_URL=http://api:5001
+    depends_on:
+      - api
+    restart: unless-stopped
+
+  api:
+    build: ./api
+    depends_on:
+      - cache
+    restart: unless-stopped
+
+  cache:
+    image: ${REDIS_IMAGE}
+    volumes:
+      - cache-data:/data
+    restart: unless-stopped
+
+volumes:
+  cache-data:

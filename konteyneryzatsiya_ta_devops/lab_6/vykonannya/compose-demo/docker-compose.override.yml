@@ -1,0 +1,6 @@
+services:
+  web:
+    volumes:
+      - ./web:/app
+    environment:
+      - FLASK_DEBUG=1

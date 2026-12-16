@@ -1,0 +1,5 @@
+
+# clasp / OAuth secrets
+creds.json
+.clasprc.json
+client_secret*.json

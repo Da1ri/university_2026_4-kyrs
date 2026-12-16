@@ -1,0 +1,699 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>Звіт з лабораторної роботи №2</title>
+<style>
+    @page {
+        size: A4;
+        margin-top: 2cm;
+        margin-bottom: 2cm;
+        margin-left: 3cm;
+        margin-right: 1.5cm;
+    }
+    * {
+        font-family: "Times New Roman", Times, serif;
+    }
+    body {
+        font-family: "Times New Roman", Times, serif;
+        font-size: 14pt;
+        line-height: 1.35;
+        color: #000000;
+        margin: 0;
+        padding: 0;
+    }
+    div, p, h1, h2, h3, h4, span, b, i, td, th, li {
+        font-family: "Times New Roman", Times, serif;
+    }
+    p {
+        margin: 0;
+        padding: 0;
+        text-indent: 1.25cm;
+        text-align: justify;
+        line-height: 1.35;
+    }
+    p.no-indent {
+        text-indent: 0cm;
+    }
+    .title-header {
+        text-align: center;
+        font-size: 14pt;
+        font-weight: bold;
+        margin-top: 0px;
+        margin-bottom: 6px;
+        line-height: 1.3;
+        text-indent: 0cm;
+    }
+    .title-dept {
+        text-align: center;
+        font-size: 13pt;
+        margin-bottom: 75px;
+        line-height: 1.3;
+        text-indent: 0cm;
+    }
+    .title-label {
+        text-align: center;
+        font-size: 13pt;
+        margin-bottom: 6px;
+        text-indent: 0cm;
+    }
+    .title-subject {
+        text-align: center;
+        font-size: 15pt;
+        font-weight: bold;
+        margin-bottom: 60px;
+        line-height: 1.3;
+        text-indent: 0cm;
+    }
+    .title-labnum {
+        text-align: center;
+        font-size: 15pt;
+        font-weight: bold;
+        margin-bottom: 8px;
+        text-indent: 0cm;
+    }
+    .title-labtitle {
+        text-align: center;
+        font-size: 14pt;
+        font-weight: bold;
+        margin-bottom: 120px;
+        line-height: 1.3;
+        text-indent: 0cm;
+    }
+    .student-block {
+        text-align: right;
+        margin-bottom: 130px;
+        text-indent: 0cm;
+    }
+    .student-line {
+        text-align: right;
+        font-size: 13.5pt;
+        margin-bottom: 3px;
+        text-indent: 0cm;
+        line-height: 1.3;
+    }
+    .city-year {
+        text-align: center;
+        font-size: 13.5pt;
+        margin-bottom: 0px;
+        text-indent: 0cm;
+    }
+    h1 {
+        font-size: 15pt;
+        font-weight: bold;
+        text-align: left;
+        margin-top: 24px;
+        margin-bottom: 12px;
+        text-transform: uppercase;
+        text-indent: 0cm;
+    }
+    h2 {
+        font-size: 14pt;
+        font-weight: bold;
+        text-align: left;
+        margin-top: 18px;
+        margin-bottom: 8px;
+        text-indent: 0cm;
+    }
+    h3 {
+        font-size: 14pt;
+        font-weight: bold;
+        font-style: italic;
+        margin-top: 12px;
+        margin-bottom: 6px;
+        text-indent: 0cm;
+    }
+    ul, ol {
+        margin-top: 4px;
+        margin-bottom: 6px;
+        padding-left: 2cm;
+    }
+    li {
+        text-align: justify;
+        margin-bottom: 4px;
+        line-height: 1.35;
+    }
+    .code-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 10px 0;
+        border: 1pt solid #333333;
+        background-color: #fbfbfb;
+    }
+    .code-table td {
+        padding: 10px 14px;
+        font-family: 'Consolas', 'Courier New', monospace;
+        font-size: 9.5pt;
+        line-height: 1.25;
+        color: #1e1e1e;
+        border: 1pt solid #333333;
+        white-space: pre-wrap;
+        word-wrap: break-word;
+        text-align: left;
+    }
+    .listing-caption {
+        font-size: 12pt;
+        font-weight: bold;
+        margin-top: 10px;
+        margin-bottom: 4px;
+        text-indent: 0;
+    }
+    .console-box {
+        background-color: #1e1e1e;
+        color: #d4d4d4;
+        border: 1pt solid #333333;
+        padding: 10px 14px;
+        font-family: 'Consolas', 'Courier New', monospace;
+        font-size: 9pt;
+        line-height: 1.2;
+        white-space: pre-wrap;
+        word-wrap: break-word;
+        margin: 10px 0;
+    }
+    .figure-caption {
+        font-size: 12pt;
+        text-align: center;
+        font-style: italic;
+        margin-top: 4px;
+        margin-bottom: 14px;
+        text-indent: 0;
+    }
+    .data-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 12px 0;
+        font-size: 11pt;
+    }
+    .data-table th, .data-table td {
+        border: 1pt solid #000000;
+        padding: 6px 10px;
+        text-align: center;
+        vertical-align: middle;
+        line-height: 1.25;
+    }
+    .data-table th {
+        background-color: #e9ecef;
+        font-weight: bold;
+    }
+    .table-caption {
+        font-size: 12pt;
+        font-weight: bold;
+        text-align: right;
+        margin-top: 10px;
+        margin-bottom: 4px;
+        text-indent: 0;
+    }
+    .qa-box {
+        margin-top: 10px;
+        margin-bottom: 12px;
+    }
+    .qa-title {
+        font-weight: bold;
+        text-indent: 1.25cm;
+        margin-bottom: 3px;
+        text-align: justify;
+    }
+    .qa-ans {
+        text-indent: 1.25cm;
+        text-align: justify;
+        margin-top: 0;
+    }
+</style>
+</head>
+<body>
+
+<!-- ТИТУЛЬНА СТОРІНКА БЕЗ ВАРІАНТА (ТАК ЯК В УМОВАХ НЕМАЄ ВАРІАНТІВ) -->
+<div class="title-page">
+    <p class="title-header">Кам'янець-Подільський національний університет імені Івана Огієнка</p>
+    <p class="title-dept">Кафедра комп'ютерних наук</p>
+
+    <p class="title-label">Навчальна дисципліна</p>
+    <p class="title-subject">«Технології розподілених систем та паралельних обчислень»</p>
+
+    <p class="title-labnum">Лабораторні заняття № 2:</p>
+    <p class="title-labtitle">«Стани потоків та дослідження їх виконання»</p>
+
+    <div class="student-block">
+        <p class="student-line">Виконав:</p>
+        <p class="student-line">студент 4-го курсу</p>
+        <p class="student-line">групи KN1-B23</p>
+        <p class="student-line"><b>Серебрянський Артем Олександрович</b></p>
+    </div>
+
+    <p class="city-year">Кам'янець-Подільський – 2026</p>
+</div>
+
+<!-- РОЗДІЛ 1 (СТОРІНКА 2) -->
+<h1 style="page-break-before: always;">1. МЕТА РОБОТИ ТА СЕРЕДОВИЩЕ ДОСЛІДЖЕННЯ</h1>
+
+<p class="no-indent"><b>Мета лабораторної роботи:</b></p>
+<ul>
+    <li><b>Освітня:</b> сформувати системне теоретичне розуміння життєвого циклу потоків (Thread Lifecycle) у середовищі .NET / CLR, базових та прапорцевих станів згідно з переліком <code>ThreadState</code>, внутрішніх причин та механізмів переходу потоку між станами ініціалізації, готовності, блокування та завершення;</li>
+    <li><b>Практична:</b> набути стійких практичних умінь та навичок програмного моніторингу станів потоків у мові C#, спостереження за їх зміною під час виконання, застосування методів <code>Start()</code>, <code>Sleep()</code>, <code>Join()</code>, а також високоточного вимірювання часу життя потоків за допомогою класу <code>Stopwatch</code> та побудови прикладної імітаційної моделі паралельної бойової роботи автономних одиниць;</li>
+    <li><b>Дослідницька:</b> експериментально дослідити поведінку диспетчера планувальника операційної системи (OS Thread Scheduler), природу квантування процесорного часу (Time Slicing), системні накладні витрати на перемикання контексту ядра (Context Switching Overhead) та вплив дискретності інтервалів опитування на повноту картини переходів;</li>
+    <li><b>Інструментальна:</b> закріпити навички розробки багатопотокових програм мовою C# з використанням просторів імен <code>System.Threading</code> та <code>System.Diagnostics</code> у середовищі Visual Studio / Visual Studio Code під керуванням операційної системи Windows 11.</li>
+</ul>
+
+<p class="no-indent"><b>Апаратне та програмне забезпечення:</b></p>
+<ul>
+    <li><b>Апаратне забезпечення:</b> персональний комп'ютер на базі багатоядерного процесора з підтримкою симетричної багатопотоковості (SMT / Hyper-Threading);</li>
+    <li><b>Операційна система:</b> Microsoft Windows 11 Pro (64-bit);</li>
+    <li><b>Середовище та засоби розробки:</b> Microsoft .NET Framework / .NET SDK, компілятор Roslyn C#, Visual Studio / Visual Studio Code, термінал Windows PowerShell / Windows Terminal.</li>
+</ul>
+
+<!-- РОЗДІЛ 2 -->
+<h1>2. ТЕОРЕТИЧНІ ВІДОМОСТІ</h1>
+
+<p>Потік виконання (Thread) у середовищі .NET проходить визначені етапи свого життєвого циклу. На різних етапах він може існувати лише в пам'яті керованого середовища, активно виконувати машинні інструкції на процесорному ядрі, очікувати завершення часового інтервалу чи зовнішньої події або повністю завершити роботу.</p>
+
+<p>Для дослідження поточного стану потоку в C# використовується властивість <code>ThreadState</code> класу <code>System.Threading.Thread</code>. Значення цієї властивості належить до перелічувального типу, який містить комбінацію бітових прапорців. Основними станами життєвого циклу під час дослідження є:</p>
+<ul>
+    <li><b>Unstarted:</b> потік інстанційовано як об'єкт мови C#, виділено пам'ять у керованій купі під об'єкт <code>Thread</code>, проте системний потік ядра ОС ще не створено, стек викликів не виділено, і метод потоку ще не розпочато;</li>
+    <li><b>Running:</b> потік активовано викликом методу <code>Start()</code>; він або безпосередньо виконує інструкції на ядрі CPU, або перебуває в черзі готових до виконання потоків (Ready Queue) в очікуванні виділення кванта часу;</li>
+    <li><b>WaitSleepJoin:</b> потік тимчасово не виконує корисну роботу, оскільки добровільно заблокований внаслідок виклику <code>Thread.Sleep()</code>, очікування завершення іншого потоку через <code>Join()</code> або очікування захоплення монітора синхронізації <code>lock</code>;</li>
+    <li><b>Stopped:</b> виконання методу потоку повністю завершено (в результаті штатного виходу або аварійного виключення). Потік вивільнив ресурси ядра ОС. Повторний запуск потоку в стані <code>Stopped</code> неможливий і призводить до виключення <code>ThreadStateException</code>.</li>
+</ul>
+
+<p>Властивість <code>ThreadState</code> призначена виключно для спостереження, моніторингу та налагодження. Її циклічне опитування (Active Polling) фіксує лише дискретні миттєві стани потоку в моменти перевірки і не повинно використовуватися як засіб синхронізації міжпотокової взаємодії. Для надійної синхронізації завершення роботи потоків застосовується метод <code>Thread.Join()</code>.</p>
+
+<!-- РОЗДІЛ 3 -->
+<h1>3. ХІД ВИКОНАННЯ РОБОТИ ТА ПРАКТИЧНІ РЕЗУЛЬТАТИ</h1>
+
+<h2>Завдання 1. Базове дослідження динаміки станів та часу життя потоків</h2>
+
+<p><b>Умова завдання:</b> Створіть програму, яка запускає 3 додаткові потоки з різною запланованою тривалістю роботи ($T_1 = 3$ с, $T_2 = 6$ с, $T_3 = 9$ с). Головний потік у циклі з інтервалом в 1 секунду опитує та виводить у консоль поточний стан кожного потоку (<code>ThreadState</code>). За допомогою <code>Stopwatch</code> або <code>DateTime</code> зафіксуйте точний момент часу, коли кожен потік переходить у стан <code>Stopped</code>, та обчисліть його фактичний час життя в мілісекундах. Рівно на 10-й секунді від початку експерименту головний потік повинен виконати фінальний контрольний зріз станів (включно із власним станом) і переконатися, що всі 3 додаткові потоки завершили роботу.</p>
+
+<p><b>Хід виконання:</b> Розроблено програму <code>Task1.cs</code>. Для вимірювання точного часу життя кожного потоку застосовано екземпляри високоточного таймера <code>System.Diagnostics.Stopwatch</code>. Головний потік створює три окремі потоки <code>t1</code>, <code>t2</code>, <code>t3</code>, фіксує їхній початковий стан <code>Unstarted</code>, одночасно ініціює їх виконання через <code>Start()</code> та запускає глобальний таймер спостереження. Потім із секундним інтервалом (від 1 до 9 секунд) головний потік зчитує та виводить у консоль значення властивості <code>ThreadState</code> для всіх потоків. Рівно на 10-й секунді експерименту виконується фінальний контрольний зріз станів усіх потоків, включно зі станом головного потоку <code>Main</code>.</p>
+
+<p class="listing-caption"><b>Лістинг 2.1 — Програмний код Завдання 1 (Task1.cs)</b></p>
+<table class="code-table">
+<tr>
+<td><pre style="margin:0; font-family:'Consolas',monospace; font-size:9pt; line-height:1.25;">using System;
+using System.Diagnostics;
+using System.Threading;
+
+namespace Lab2
+{
+    public class Task1
+    {
+        private static Stopwatch sw = new Stopwatch();
+
+        private static string stopTime1 = "";
+        private static long lifetime1 = 0;
+
+        private static string stopTime2 = "";
+        private static long lifetime2 = 0;
+
+        private static string stopTime3 = "";
+        private static long lifetime3 = 0;
+
+        public static void Work1()
+        {
+            Stopwatch localSw = Stopwatch.StartNew();
+            Thread.Sleep(3000);
+            localSw.Stop();
+            lifetime1 = localSw.ElapsedMilliseconds;
+            stopTime1 = DateTime.Now.ToString("HH:mm:ss.fff");
+        }
+
+        public static void Work2()
+        {
+            Stopwatch localSw = Stopwatch.StartNew();
+            Thread.Sleep(6000);
+            localSw.Stop();
+            lifetime2 = localSw.ElapsedMilliseconds;
+            stopTime2 = DateTime.Now.ToString("HH:mm:ss.fff");
+        }
+
+        public static void Work3()
+        {
+            Stopwatch localSw = Stopwatch.StartNew();
+            Thread.Sleep(9000);
+            localSw.Stop();
+            lifetime3 = localSw.ElapsedMilliseconds;
+            stopTime3 = DateTime.Now.ToString("HH:mm:ss.fff");
+        }
+
+        public static void Main(string[] args)
+        {
+            Console.OutputEncoding = System.Text.Encoding.UTF8;
+            Console.WriteLine("=== ЛАБОРАТОРНА РОБОТА №2. ЗАВДАННЯ 1 ===");
+            Console.WriteLine("Дослідження динаміки станів та часу життя потоків\n");
+
+            Thread t1 = new Thread(Work1) { Name = "Потік 1 (3 с)" };
+            Thread t2 = new Thread(Work2) { Name = "Потік 2 (6 с)" };
+            Thread t3 = new Thread(Work3) { Name = "Потік 3 (9 с)" };
+
+            Console.WriteLine("[T = 0 с] Стан до запуску:");
+            Console.WriteLine("  " + t1.Name + ": " + t1.ThreadState);
+            Console.WriteLine("  " + t2.Name + ": " + t2.ThreadState);
+            Console.WriteLine("  " + t3.Name + ": " + t3.ThreadState + "\n");
+
+            sw.Start();
+            t1.Start();
+            t2.Start();
+            t3.Start();
+
+            Console.WriteLine("--- Запуск опитування станів кожну 1 секунду ---");
+
+            for (int sec = 1; sec <= 9; sec++)
+            {
+                Thread.Sleep(1000);
+                Console.WriteLine(string.Format("\n[T = {0} с] (Пройшло: {1} мс)", sec, sw.ElapsedMilliseconds));
+                Console.WriteLine("  " + t1.Name + ": " + t1.ThreadState);
+                Console.WriteLine("  " + t2.Name + ": " + t2.ThreadState);
+                Console.WriteLine("  " + t3.Name + ": " + t3.ThreadState);
+            }
+
+            long remainingMs = 10000 - sw.ElapsedMilliseconds;
+            if (remainingMs > 0)
+            {
+                Thread.Sleep((int)remainingMs);
+            }
+
+            sw.Stop();
+
+            Console.WriteLine("\n==================================================");
+            Console.WriteLine("=== ФІНАЛЬНИЙ КОНТРОЛЬНИЙ ЗРІЗ (T = 10.0 с) ===");
+            Console.WriteLine("  Головний потік (Main): " + Thread.CurrentThread.ThreadState);
+            Console.WriteLine("  " + t1.Name + ": " + t1.ThreadState);
+            Console.WriteLine("  " + t2.Name + ": " + t2.ThreadState);
+            Console.WriteLine("  " + t3.Name + ": " + t3.ThreadState);
+            Console.WriteLine("==================================================\n");
+
+            Console.WriteLine("=== ПІДСУМКОВІ МЕТРИКИ ЗАВЕРШЕННЯ ПОТОКІВ ===");
+            Console.WriteLine("Потік 1: Час завершення = " + stopTime1 + ", Фактичний час життя = " + lifetime1 + " мс");
+            Console.WriteLine("Потік 2: Час завершення = " + stopTime2 + ", Фактичний час життя = " + lifetime2 + " мс");
+            Console.WriteLine("Потік 3: Час завершення = " + stopTime3 + ", Фактичний час життя = " + lifetime3 + " мс");
+        }
+    }
+}</pre></td>
+</tr>
+</table>
+
+<p style="text-align: center; text-indent: 0; margin-top: 10pt; margin-bottom: 4pt;"><img src="c:/Users/Naglo/Desktop/university/tekhnolohiyi_rozpodilenykh_system_ta_paralelnykh_obchyslen/lab_2/vykonannya/screenshot_task1.png" width="520" alt="Термінал: Результат виконання Завдання 1"></p>
+<p class="figure-caption">Рис. 2.1 — Результат виконання Завдання 1: фіксація зміни станів потоків від 1 до 9 секунд та фінальний контрольний зріз на 10-й секунді</p>
+
+<p class="table-caption">Таблиця 2.1 — Динаміка станів та фактичний час життя потоків</p>
+<table class="data-table">
+    <tr>
+        <th>Назва потоку</th>
+        <th>Запланований час</th>
+        <th>Стани на 1, 3, 6, 9 сек</th>
+        <th>Точний час завершення (HH:mm:ss.fff)</th>
+        <th>Фактичний час життя (мс)</th>
+    </tr>
+    <tr>
+        <td><b>Потік 1</b></td>
+        <td>3 с (3000 мс)</td>
+        <td>1с: WaitSleepJoin<br>3с: Stopped<br>6с: Stopped<br>9с: Stopped</td>
+        <td>00:05:09.291</td>
+        <td><b>3009 мс</b></td>
+    </tr>
+    <tr>
+        <td><b>Потік 2</b></td>
+        <td>6 с (6000 мс)</td>
+        <td>1с: WaitSleepJoin<br>3с: WaitSleepJoin<br>6с: Stopped<br>9с: Stopped</td>
+        <td>00:05:12.282</td>
+        <td><b>6001 мс</b></td>
+    </tr>
+    <tr>
+        <td><b>Потік 3</b></td>
+        <td>9 с (9000 мс)</td>
+        <td>1с: WaitSleepJoin<br>3с: WaitSleepJoin<br>6с: WaitSleepJoin<br>9с: Stopped</td>
+        <td>00:05:15.296</td>
+        <td><b>9014 мс</b></td>
+    </tr>
+</table>
+
+<p class="no-indent"><b>Аналітичні висновки та відповіді до Завдання 1:</b></p>
+<div class="qa-box">
+    <p class="qa-title">1. Чому під час затримки Thread.Sleep() властивість ThreadState повертає значення WaitSleepJoin, а не Running?</p>
+    <p class="qa-ans"><b>Відповідь:</b> Під час виконання виклику <code>Thread.Sleep()</code> потік добровільно відмовляється від виділеного йому процесорного кванта часу і сигналізує диспетчеру планувальника ОС про призупинення виконання. Операційна система знімає потік із черги готових до виконання потоків (Ready Queue) і переводить його до системної черги очікування таймера. Оскільки в цей час потік фізично не виконує машинних інструкцій на ядрі CPU і не споживає обчислювальних ресурсів, середовище CLR відображає його стан як <code>WaitSleepJoin</code>. Стан <code>Running</code> сигналізує виключно про готовність до виконання або активне виконання коду на процесорі.</p>
+</div>
+
+<div class="qa-box">
+    <p class="qa-title">2. Чим пояснюється невелика різниця (у мілісекундах) між запланованим часом затримки та фактичним часом життя потоку?</p>
+    <p class="qa-ans"><b>Відповідь:</b> Невелика різниця (3009 мс замість 3000 мс для Потоку 1 та 9014 мс замість 9000 мс для Потоку 3) зумовлена специфікою роботи системного таймера та планувальника ОС Windows. Стандартний системний квант переривання таймера у Windows становить приблизно 15.625 мс. Метод <code>Thread.Sleep(N)</code> гарантує затримку <i>не менше ніж</i> на N мілісекунд, але пробудження та повернення потоку в чергу диспетчеризації залежить від черги інших системних процесів, завантаженості шини пам'яті та накладних витрат на перемикання контексту ядра ОС (Context Switch Overhead).</p>
+</div>
+
+<div class="qa-box">
+    <p class="qa-title">3. У якому стані перебуває головний потік під час виконання фінального контрольного зрізу на 10-й секунді?</p>
+    <p class="qa-ans"><b>Відповідь:</b> Під час здійснення контрольного зрізу на 10-й секунді головний потік перебуває в стані <code>Running</code>. Це зумовлено тим, що в момент перевірки він безпосередньо виконує команди методу <code>Main()</code> на процесорному ядрі: опитує стан властивості <code>ThreadState</code> кожного з дочірніх потоків та виводить форматовану інформацію на екран консолі.</p>
+</div>
+
+<!-- ЗАВДАННЯ 2 -->
+<h2>Завдання 2. Прикладна модель: Моделювання військової операції</h2>
+
+<p><b>Фізична постановка задачі:</b> Командир підрозділу отримав завдання керувати наступальною операцією. Для забезпечення синхронності та ефективності дій на полі бою необхідно змоделювати процес бойової роботи танкової групи в умовах динамічної обстановки та можливих бойових втрат. Об’єктами моделювання є 4 танкові екіпажі, які діють як самостійні активні одиниці (паралельні процеси / потоки), координовані центральним пунктом управління (головним потоком). Фізична взаємодія охоплює: 1) етап передстартової підготовки техніки (1–3 с); 2) вихід на рубіж атаки за єдиним сигналом (5–10 с); 3) ймовірність 20% випадкового бойового ураження техніки противником (потік достроково припиняє виконання та переходить у стан <code>Stopped</code>); 4) моніторинг станів потоків на кожному етапі.</p>
+
+<p><b>Хід виконання:</b> Розроблено програму <code>Task2.cs</code> та допоміжний клас <code>TankData</code> для збереження індивідуальних параметрів бойової машини. Кожен екіпаж моделюється окремим екземпляром <code>Thread</code>. Головний потік фіксує початковий стан екіпажів до пуску двигунів (<code>Unstarted</code>), дає команду на запуск та перевіряє стан під час прогріву та перевірки систем (<code>WaitSleepJoin</code>). Після завершення підготовки головний потік координує наступальну фазу. Під час атаки обчислюється 20% ймовірність бойового ураження техніки. Головний потік через <code>Join()</code> очікує завершення виконання операції всіма танками та формує підсумковий звіт.</p>
+
+<p class="listing-caption"><b>Лістинг 2.2 — Програмний код Завдання 2 (Task2.cs)</b></p>
+<table class="code-table">
+<tr>
+<td><pre style="margin:0; font-family:'Consolas',monospace; font-size:9pt; line-height:1.25;">using System;
+using System.Threading;
+
+namespace Lab2
+{
+    public class TankData
+    {
+        public int TankNumber { get; set; }
+        public int PrepTimeMs { get; set; }
+        public int AttackTimeMs { get; set; }
+        public string Outcome { get; set; }
+        public string FinalState { get; set; }
+        public Thread ThreadObj { get; set; }
+
+        public TankData(int number)
+        {
+            TankNumber = number;
+            Outcome = "В процесі";
+            FinalState = "Unstarted";
+        }
+    }
+
+    public class Task2
+    {
+        private static TankData[] tanks = new TankData[4];
+        private static Random rand = new Random();
+
+        public static void TankCrewMethod(object param)
+        {
+            TankData tank = (TankData)param;
+
+            // Phase 1: Preparation (1 - 3 seconds)
+            int prep = rand.Next(1000, 3001);
+            tank.PrepTimeMs = prep;
+            Thread.Sleep(prep);
+
+            // Phase 2: Attack (5 - 10 seconds) with 20% casualty chance
+            int attack = rand.Next(5000, 10001);
+            tank.AttackTimeMs = attack;
+
+            // Check for casualty during attack (20% chance)
+            bool isDestroyed = (rand.Next(1, 101) <= 20);
+
+            if (isDestroyed)
+            {
+                // Simulated combat damage after part of the attack
+                Thread.Sleep(attack / 2);
+                tank.Outcome = "Вибув з бою (Уражений противником)";
+                tank.FinalState = Thread.CurrentThread.ThreadState.ToString();
+                return;
+            }
+
+            Thread.Sleep(attack);
+            tank.Outcome = "Успішно виконав завдання";
+            tank.FinalState = Thread.CurrentThread.ThreadState.ToString();
+        }
+
+        public static void Main(string[] args)
+        {
+            Console.OutputEncoding = System.Text.Encoding.UTF8;
+            Console.WriteLine("=== ЛАБОРАТОРНА РОБОТА №2. ЗАВДАННЯ 2 ===");
+            Console.WriteLine("Моделювання військової наступальної операції танкової групи\n");
+
+            // Initialize tanks and threads
+            for (int i = 0; i < 4; i++)
+            {
+                tanks[i] = new TankData(i + 1);
+                int tankIndex = i;
+                tanks[i].ThreadObj = new Thread(TankCrewMethod) { Name = "Танк " + (i + 1) };
+            }
+
+            Console.WriteLine("--- ФАЗА 0: Стан екіпажів до запуску двигунів (Unstarted) ---");
+            for (int i = 0; i < 4; i++)
+            {
+                Console.WriteLine("  " + tanks[i].ThreadObj.Name + ": " + tanks[i].ThreadObj.ThreadState);
+            }
+
+            Console.WriteLine("\n--- ФАЗА 1: Запуск екіпажів та передстартова підготовка ---");
+            for (int i = 0; i < 4; i++)
+            {
+                tanks[i].ThreadObj.Start(tanks[i]);
+            }
+
+            // Monitor preparation phase
+            Thread.Sleep(500);
+            Console.WriteLine("\nМоніторинг станів під час підготовки (запуск двигунів):");
+            for (int i = 0; i < 4; i++)
+            {
+                Console.WriteLine("  " + tanks[i].ThreadObj.Name + ": " + tanks[i].ThreadObj.ThreadState);
+            }
+
+            // Wait for all tanks to finish preparation (max 3 sec + buffer)
+            Thread.Sleep(3000);
+
+            Console.WriteLine("\n--- ФАЗА 2: Вихід на рубіж атаки та бойова робота ---");
+            Console.WriteLine("Моніторинг станів під час активного бою:");
+            for (int i = 0; i < 4; i++)
+            {
+                Console.WriteLine("  " + tanks[i].ThreadObj.Name + ": " + tanks[i].ThreadObj.ThreadState);
+            }
+
+            // Wait for all threads to finish operation completely
+            for (int i = 0; i < 4; i++)
+            {
+                tanks[i].ThreadObj.Join();
+                tanks[i].FinalState = tanks[i].ThreadObj.ThreadState.ToString();
+            }
+
+            Console.WriteLine("\n=========================================================================================");
+            Console.WriteLine("=== ЗВЕДЕНИЙ ЗВІТ БОЙОВОЇ ОПЕРАЦІЇ ТАНКОВОЇ ГРУПИ ===");
+            Console.WriteLine("=========================================================================================");
+            Console.WriteLine(string.Format("{0,-10} | {1,-18} | {2,-18} | {3,-32} | {4,-12}",
+                "Танк №", "Час підготовки", "Тривалість атаки", "Результат виконання", "Фінальний стан"));
+            Console.WriteLine(new string('-', 97));
+
+            for (int i = 0; i < 4; i++)
+            {
+                Console.WriteLine(string.Format("{0,-10} | {1,-18} | {2,-18} | {3,-32} | {4,-12}",
+                    "Танк №" + tanks[i].TankNumber,
+                    tanks[i].PrepTimeMs + " мс",
+                    tanks[i].AttackTimeMs + " мс",
+                    tanks[i].Outcome,
+                    tanks[i].FinalState));
+            }
+            Console.WriteLine("=========================================================================================");
+        }
+    }
+}</pre></td>
+</tr>
+</table>
+
+<p style="text-align: center; text-indent: 0; margin-top: 10pt; margin-bottom: 4pt;"><img src="c:/Users/Naglo/Desktop/university/tekhnolohiyi_rozpodilenykh_system_ta_paralelnykh_obchyslen/lab_2/vykonannya/screenshot_task2.png" width="520" alt="Термінал: Результат виконання Завдання 2"></p>
+<p class="figure-caption">Рис. 2.2 — Результат моделювання військової наступальної операції танкової групи та моніторинг станів екіпажів</p>
+
+<p class="table-caption">Таблиця 2.2 — Зведений звіт бойової операції танкової групи</p>
+<table class="data-table">
+    <tr>
+        <th>Танк №</th>
+        <th>Час підготовки</th>
+        <th>Тривалість атаки</th>
+        <th>Результат виконання</th>
+        <th>Фінальний стан</th>
+    </tr>
+    <tr>
+        <td><b>Танк №1</b></td>
+        <td>2682 мс</td>
+        <td>9889 мс</td>
+        <td>Успішно виконав завдання</td>
+        <td><code>Stopped</code></td>
+    </tr>
+    <tr>
+        <td><b>Танк №2</b></td>
+        <td>1107 мс</td>
+        <td>6828 мс</td>
+        <td>Успішно виконав завдання</td>
+        <td><code>Stopped</code></td>
+    </tr>
+    <tr>
+        <td><b>Танк №3</b></td>
+        <td>1647 мс</td>
+        <td>5292 мс</td>
+        <td>Успішно виконав завдання</td>
+        <td><code>Stopped</code></td>
+    </tr>
+    <tr>
+        <td><b>Танк №4</b></td>
+        <td>2718 мс</td>
+        <td>8911 мс</td>
+        <td>Успішно виконав завдання</td>
+        <td><code>Stopped</code></td>
+    </tr>
+</table>
+
+<p class="no-indent"><b>Пояснення подій та причин зміни станів у моделі:</b></p>
+<p>1. <b>Стан Unstarted (Фаза 0):</b> Створено 4 об'єкти <code>Thread</code>. Системні ресурси об'єкта C# ініціалізовано, проте планувальник ОС ще не виділив системний стек та дескриптор виконання, потік ще не розпочав виконання методу <code>TankCrewMethod</code>.</p>
+<p>2. <b>Стан WaitSleepJoin (Фази 1 та 2):</b> Після виклику <code>.Start()</code> екіпажі починають підготовку техніки. Виклик <code>Thread.Sleep(prep)</code> (1–3 с) переводить потоки в режим очікування таймера ОС, звільняючи ядра CPU. Аналогічно на етапі бойового висунення виклик <code>Thread.Sleep(attack)</code> (5–10 с) також утримує потік у стані <code>WaitSleepJoin</code>.</p>
+<p>3. <b>Стан Stopped (Фініш / Втрата):</b> У разі бойового ураження (20% випадкова ймовірність) потік викликає оператор <code>return</code> після скороченої затримки, що передчасно завершує роботу методу та переводить потік у термінальний стан <code>Stopped</code>. Екіпажі, що не зазнали ураження, відпрацьовують повну тривалість атаки, фіксують успіх і також завершують виконання, переходячи в <code>Stopped</code>. Головний потік пункту управління здійснює очікування завершення операції всіма одиницями через метод <code>Join()</code>.</p>
+
+<!-- РОЗДІЛ 4 -->
+<h1>4. ВІДПОВІДІ НА КОНТРОЛЬНІ ЗАПИТАННЯ ПРИ ЗАХИСТІ РОБОТИ</h1>
+
+<div class="qa-box">
+    <p class="qa-title">1. Які основні стани життєвого циклу потоку визначені в .NET через перелічувальний тип ThreadState?</p>
+    <p class="qa-ans"><b>Відповідь:</b> У .NET через перелічувальний тип <code>System.Threading.ThreadState</code> визначені такі основні стани: <code>Unstarted</code> (потік створено, але виконання методу ще не розпочато викликом <code>Start()</code>), <code>Running</code> (потік активний: або виконується на процесорі, або перебуває в черзі готових до виконання потоків Ready Queue), <code>WaitSleepJoin</code> (потік тимчасово призупинено внаслідок <code>Sleep()</code>, <code>Join()</code> або очікування блокування), <code>Stopped</code> (роботу потоку повністю завершено). Крім того, тип містить прапорці <code>Background</code>, <code>StopRequested</code>, <code>SuspendRequested</code>, <code>Suspended</code>, <code>AbortRequested</code> та <code>Aborted</code>.</p>
+</div>
+
+<div class="qa-box">
+    <p class="qa-title">2. Чим стан Unstarted відрізняється від стану Running з точки зору виділення системних ресурсів операційною системою?</p>
+    <p class="qa-ans"><b>Відповідь:</b> У стані <code>Unstarted</code> потік існує лише як керований об'єкт мови C# у пам'яті (Managed Object). Операційна система ще не створила для нього нативний потік рівня ядра (Native Kernel Thread), не виділила окремий системний стек викликів (за замовчуванням 1 МБ), не ініціалізувала блок оточення потоку (TEB) та регістровий контекст CPU. У стані <code>Running</code> системний потік повністю ініціалізовано на рівні ядра ОС, йому виділено ресурси, і планувальник ОС надає йому процесорні кванти часу для виконання коду.</p>
+</div>
+
+<div class="qa-box">
+    <p class="qa-title">3. Чому під час виконання виклику Thread.Sleep() властивість ThreadState повертає значення WaitSleepJoin, а не Running?</p>
+    <p class="qa-ans"><b>Відповідь:</b> Виклик <code>Thread.Sleep()</code> переводить потік у стан сну, під час якого потік добровільно віддає свій квант часу та знімається з виконання планувальником ОС. Потік переміщується в чергу очікування таймера. Оскільки він у цей інтервал не виконує машинних інструкцій і не претендує на ядра процесора, середовище CLR відображає його стан як <code>WaitSleepJoin</code>.</p>
+</div>
+
+<div class="qa-box">
+    <p class="qa-title">4. У який стан переходить потік після завершення виконання своєї функції і чи можна повторно запустити потік у стані Stopped?</p>
+    <p class="qa-ans"><b>Відповідь:</b> Після виходу з точки входу (делегата) потік незворотно переходить у стан <code>Stopped</code>. Повторно запустити потік у стані <code>Stopped</code> <b>неможливо</b> в .NET — спроба викликати <code>.Start()</code> знову призведе до генерації виключення <code>ThreadStateException</code>. Для повторного виконання коду потрібно створити новий екземпляр класу <code>Thread</code>.</p>
+</div>
+
+<div class="qa-box">
+    <p class="qa-title">5. Як інтервал опитування (пауза в циклі головного потоку) впливає на точність фіксації переходів потоку між станами?</p>
+    <p class="qa-ans"><b>Відповідь:</b> Великий інтервал опитування (наприклад, 1 секунда) є дискретним і може пропустити короткочасні проміжні стани потоку (наприклад, якщо потік перебував у стані <code>Running</code> лише декілька мілісекунд між довгими фазами <code>Sleep</code>). Чим менший інтервал опитування, тим вища роздільна здатність спостереження, проте надто часте опитування суттєво навантажує процесор і планувальник ОС (Active Polling Overhead).</p>
+</div>
+
+<div class="qa-box">
+    <p class="qa-title">6. Чому фактичний час життя потоку (зафіксований у Завданні 1) завжди трохи перевищує математичну суму затримок Thread.Sleep()?</p>
+    <p class="qa-ans"><b>Відповідь:</b> Перевищення часу виникає внаслідок системних факторів: 1) накладних витрат середовища CLR та ОС на запуск, ініціалізацію та демонтаж структур потоку; 2) квантування системного таймера операційної системи Windows (типова дискретність 15.625 мс, тому пробудження відбувається на найближчому наступному апаратному перериванні); 3) затримок у черзі планувальника ОС та збереження/відновлення контексту процесора (Context Switch).</p>
+</div>
+
+<div class="qa-box">
+    <p class="qa-title">7. У чому полягає відмінність між перевіркою завершення потоку через аналіз ThreadState == ThreadState.Stopped у циклі та очікуванням через Thread.Join()?</p>
+    <p class="qa-ans"><b>Відповідь:</b> Аналіз <code>ThreadState == Stopped</code> у циклі є «активним опитуванням» (Polling / Busy Waiting), яке або нераціонально споживає цикли процесора, або реагує із запізненням на час встановленої паузи <code>Sleep()</code>. Метод <code>Thread.Join()</code> реалізує пасивне очікування на рівні примітивів синхронізації ядра ОС: викликаючий потік повністю блокується (переходить у стан <code>WaitSleepJoin</code>) без навантаження на CPU і миттєво пробуджується планувальником ОС у момент переходу цільового потоку в термінальний стан.</p>
+</div>
+
+<div class="qa-box">
+    <p class="qa-title">8. Наведіть приклад побутової ситуації, яка ілюструє вимушений перехід процесу зі стану Running у стан WaitSleepJoin.</p>
+    <p class="qa-ans"><b>Відповідь:</b> Приклад: Водій (потік у стані <code>Running</code>) керує автомобілем дорогою до пункту призначення. Під'їхавши до залізничного переїзду із закритим шлагбаумом та червоним світлофором, водій глушить двигун або ставить машину на ручне гальмо і пасивно чекає проїзду поїзда (перехід у стан <code>WaitSleepJoin</code>: потік призупинив рух і не витрачає паливо/ресурси на марні спроби їхати). Коли поїзд проїжджає і шлагбаум відкривається (подія завершення очікування), водій вмикає передачу та відновлює активний рух (повернення в стан <code>Running</code>).</p>
+</div>
+
+<!-- РОЗДІЛ 5 -->
+<h1>5. ВИСНОВКИ</h1>
+
+<p><b>1. Дослідження життєвого циклу потоків:</b> Під час виконання лабораторної роботи № 2 було детально досліджено етапи життєвого циклу потоків у платформі .NET C#. За допомогою властивості <code>ThreadState</code> класу <code>Thread</code> практично підтверджено наявність та динаміку переходів між станами <code>Unstarted</code>, <code>Running</code>, <code>WaitSleepJoin</code> та <code>Stopped</code>. Встановлено, що після завершення тіла методу потік незворотно переходить у термінальний стан <code>Stopped</code>, повторний запуск із якого неможливий.</p>
+
+<p><b>2. Аналіз точності таймінгів та планувальника ОС:</b> За допомогою діагностичного таймера <code>Stopwatch</code> доведено, що фактичний час життя потоку дещо перевищує номінальний час затримки <code>Sleep()</code> (3009 мс проти 3000 мс, 9014 мс проти 9000 мс). Це зумовлено дискретністю системного таймера Windows (квант 15.625 мс) та системними накладними витратами на перемикання контексту ядра (Context Switch Overhead).</p>
+
+<p><b>3. Прикладна модель наступальної операції:</b> Розроблено та протестовано імітаційну модель бойової роботи підрозділу з 4 танкових екіпажів як паралельних потоків. Модель продемонструвала фази передстартової підготовки (1–3 с), атаки (5–10 с) та обробку ймовірного вибуття техніки внаслідок вогневого ураження противником (20% імовірність) із достроковим переходом потоку в <code>Stopped</code>. Головний потік пункту управління забезпечив централізовану синхронізацію через метод <code>Join()</code> та зведення фінального рапорту.</p>
+
+<p><b>4. Практична інженерна цінність:</b> Набуті практичні навички моніторингу станів потоків та розуміння механізмів очікування є критично необхідними для проєктування надійного, неблокуючого та високопродуктивного програмного забезпечення розподілених і паралельних обчислювальних систем.</p>
+
+<!-- РОЗДІЛ 6 -->
+<h1>6. СПИСОК ВИКОРИСТАНИХ ДЖЕРЕЛ</h1>
+
+<ol>
+    <li>Методичні вказівки до виконання лабораторної роботи № 2 з дисципліни «Технології розподілених систем та паралельних обчислень» / Кафедра комп'ютерних наук КПНУ ім. Івана Огієнка. — Кам'янець-Подільський, 2026. — 12 с.</li>
+    <li>Документація Microsoft Learn: Thread.ThreadState Property (System.Threading). [Електронний ресурс]. — Режим доступу: https://learn.microsoft.com/en-us/dotnet/api/system.threading.thread.threadstate</li>
+    <li>Документація Microsoft Learn: Managed Threading Basics in .NET. [Електронний ресурс]. — Режим доступу: https://learn.microsoft.com/en-us/dotnet/standard/threading/managed-threading-basics</li>
+    <li>Рихтер Дж. CLR via C#. Программирование на платформе Microsoft .NET Framework 4.5 на языке C#. 4-е изд. — СПб.: Питер, 2018. — 896 с.</li>
+    <li>Альбахари Дж., Альбахари Б. C# 12 and .NET 8 in a Nutshell: The Definitive Reference. — O'Reilly Media, 2024. — 1152 p.</li>
+</ol>
+
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Вхід у систему — Демо HTTP</title>
+</head>
+<body style="font-family: Arial, sans-serif; margin: 40px;">
+    <h2>Навчальний портал (Демонстрація незахищеного протоколу HTTP)</h2>
+    <form method="GET" action="http://10.10.10.2:8000/login">
+        <div style="margin-bottom: 10px;">
+            <label for="user">Логін користувача:</label><br>
+            <input id="user" name="user" placeholder="login" value="student" style="padding: 6px; width: 250px;">
+        </div>
+        <div style="margin-bottom: 15px;">
+            <label for="pass">Пароль:</label><br>
+            <input id="pass" name="pass" type="password" placeholder="password" value="P@ssw0rd123" style="padding: 6px; width: 250px;">
+        </div>
+        <button type="submit" style="padding: 8px 16px; background-color: #0078d4; color: white; border: none; cursor: pointer;">Увійти</button>
+    </form>
+</body>
+</html>
