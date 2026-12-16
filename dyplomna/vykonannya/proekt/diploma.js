@@ -104,3 +104,22 @@ function prepareCards() {
   console.log('ПІДСУМОК: сформовано ' + done + ', залишилось ' + (todo.length - done - failed.length) +
               ', помилки: ' + (failed.join('; ') || 'немає'));
 }
+
+/** Діагностика: параметри сторінки шаблону «Індивідуальний план» (лише читання). */
+function inspectPlanTemplate() {
+  var s = getSettings();
+  if (!s.tplId) { Logger.log('tplId порожній'); return; }
+  var f = DriveApp.getFileById(s.tplId);
+  Logger.log('Шаблон: ' + f.getName() + ' / ' + f.getMimeType());
+  var blob = fetchExport_(sheetsUrl_(s.tplId, 'xlsx', {}));
+  var files = Utilities.unzip(blob.setContentType('application/zip'));
+  var names = {};
+  var wb = files.filter(function (x) { return x.getName() === 'xl/workbook.xml'; })[0];
+  if (wb) Logger.log(wb.getDataAsString().replace(/<sheet /g, '\n<sheet ').slice(0, 1500));
+  files.forEach(function (x) {
+    if (!/^xl\/worksheets\/sheet\d+\.xml$/.test(x.getName())) return;
+    var t = x.getDataAsString();
+    var pick = function (re) { var m = t.match(re); return m ? m[0] : '-'; };
+    Logger.log(x.getName() + ' | ' + pick(/<dimension[^>]*>/) + ' | ' + pick(/<pageSetup[^>]*>/) + ' | ' + pick(/<pageMargins[^>]*>/) + ' | ' + pick(/<sheetPr>.*?<\/sheetPr>/) + ' | cols=' + (t.match(/<col /g) || []).length + ' merges=' + (t.match(/<mergeCell /g) || []).length);
+  });
+}

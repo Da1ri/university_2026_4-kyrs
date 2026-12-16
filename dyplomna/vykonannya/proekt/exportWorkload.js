@@ -90,7 +90,7 @@ function exportPlan_(person, format, settings) {
     .filter(function (c) { return c.disciplines.length > 0; });
 
   if (format === 'docx') {
-    return buildDocx_('Індивідуальний план роботи викладача. І. Навчальна робота', person, cards, settings, 'plan');
+    return buildPlanDocx_(person, cards, settings);
   }
 
   var copyFile = DriveApp.getFileById(settings.tplId).makeCopy('tmp_plan_' + Date.now());
@@ -103,16 +103,7 @@ function exportPlan_(person, format, settings) {
       return fetchExport_(sheetsUrl_(ss.getId(), 'xlsx', {}));
     }
     if (format === 'pdf') {
-      // для друку лишаємо титул, посади та аркуш навчальної роботи за поточний рік
-      var keep = ['Титульна сторінка', 'Титулка та посади', 'І. Навчальна робота 1'];
-      ss.getSheets().forEach(function (s) {
-        if (keep.indexOf(s.getName()) === -1) ss.deleteSheet(s);
-      });
-      SpreadsheetApp.flush();
-      return fetchExport_(sheetsUrl_(ss.getId(), 'pdf', {
-        size: 'A4', portrait: 'false', scale: '4', sheetnames: 'false',
-        printtitle: 'false', pagenumbers: 'false', gridlines: 'false', fzr: 'false'
-      }));
+      return exportPlanPdf_(ss);
     }
     throw new Error('Невідомий формат: ' + format);
   } finally {
@@ -149,7 +140,9 @@ function fillPlanBook_(ss, person, cards, settings) {
   if (st) {
     st.getRange(1, 1).setValue('І. НАВЧАЛЬНА РОБОТА на ' + yearText + ' навчальний рік');
     fillStudySheet_(st, planBlocks_(cards));
+    fillSignatures_(st, person, settings);
   }
+  fillPlanExtras_(ss, person, settings, yearText);
 }
 
 /** Рядки плану для чотирьох блоків: s1d, s1z, s2d, s2z. */
